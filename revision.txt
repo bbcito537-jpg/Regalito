@@ -1,0 +1,41 @@
+61: Diario persistente — sintaxis OK
+62: Diez reliquias únicas — sintaxis OK
+63: Marcador interactivo — sintaxis OK
+64: Pista de exploración — sintaxis OK
+65: Descubrimiento y guardado — sintaxis OK
+66: Diario accesible desde la órbita — sintaxis OK
+67: Recompensa secreta — sintaxis OK
+68: Sonido de descubrimiento — sintaxis OK
+69: Animación de descubrimiento — sintaxis OK
+70: Reinicio del diario y teclado — sintaxis OK
+71: Asteria explorable — sintaxis OK
+72: Proyección de estrellas 3D — sintaxis OK
+73: Conexiones luminosas — sintaxis OK
+74: Fondo cinematográfico — sintaxis OK
+75: Animación de desbloqueo — sintaxis OK
+76: Mensaje final — sintaxis OK
+77: Acorde original de descubrimiento — sintaxis OK
+78: Sonido de transición opcional — sintaxis OK
+79: Interfaz y teclado — sintaxis OK
+80: Pausa de animación y revisión — sintaxis OK
+81: Selector persistente de calidad — sintaxis OK
+82: Resolución configurable de órbita — sintaxis OK
+83: Resolución configurable de superficie — sintaxis OK
+84: Resolución configurable de Asteria — sintaxis OK
+85: Control gráfico visible — sintaxis OK
+86: Límite de 30 FPS en ahorro y pausa de dibujo oculto — sintaxis OK
+87: Menos estrellas en modo ahorro — sintaxis OK
+88: Iluminación difusa más suave — sintaxis OK
+89: Controles compactos y áreas seguras — sintaxis OK
+90: Evitar pérdida de gesto al perder captura — sintaxis OK
+
+91: Introducción opcional, una vez por dispositivo — sintaxis OK
+92: Legibilidad y desplazamiento de mensajes — sintaxis OK
+93: Final de Asteria con contador de luces — sintaxis OK
+94: Navegación del diario con retorno desde Asteria — sintaxis OK
+95: Teclado para explorar Asteria — sintaxis OK
+96: Áreas seguras y contraste del diario — sintaxis OK
+97: Reliquias: evitar recolección duplicada — sintaxis OK
+98: Evitar apertura repetida de Asteria — sintaxis OK
+99: Verificación de 18 texturas JPEG y código — sintaxis OK
+100: Empaquetado final y comprobación de integridad — sintaxis OK
